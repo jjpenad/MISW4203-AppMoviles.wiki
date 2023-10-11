@@ -1,1 +1,8 @@
-Welcome to the MISW4203-AppMoviles wiki!
+# Integrantes del equipo
+
+| Nombre                             | Correo                            |
+|-----------------------------------|-----------------------------------|
+| Nicolas Rey                       | n.reyd@uniandes.edu.co            |
+| Sebastian Gustavo Moreno          | sg.moreno1543@uniandes.edu.co     |
+| Juan Jose Peña                    | jj.penad@uniandes.edu.co          |
+| Esneider Restrepo                 | e.restrepoe@uniandes.edu.co       |
