@@ -12,8 +12,5 @@
 #### Arquitectura
 
 ----------
-#### Proyecto
-*
-----------
 #### Flujos de trabajo
 * [Flujo de Trabajo](Flujo-de-trabajo)
