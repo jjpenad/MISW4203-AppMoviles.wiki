@@ -1,3 +1,6 @@
+## Compromisos
+[Compromisos.docx](https://github.com/jjpenad/MISW4203-AppMoviles/files/12909757/Compromisos.docx)
+
 ## Historias de usuario
 
 | Identificador          | Nombre       | Descripción     | PHU | Tareas | Sprint |
