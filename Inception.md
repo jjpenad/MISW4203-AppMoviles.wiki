@@ -3,7 +3,7 @@
 
 ## Diseño UX/UI
 
-[Diseño UX/UI](https://www.figma.com/file/BB2mPdHtedloEuNrPdCqPI/App?type=design&node-id=0%3A1&mode=design&t=L9usIHMY8F2zh2nI-1)
+[Diseño UX/UI](https://www.figma.com/proto/BB2mPdHtedloEuNrPdCqPI/App?type=design&node-id=16-2503&t=5VFoXBAPayPKtgXp-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=16%3A2503&mode=design)
 ## Historias de usuario
 
 | Identificador          | Nombre       | Descripción     | PHU | Tareas | Sprint |
