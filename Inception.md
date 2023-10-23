@@ -1,6 +1,9 @@
 ## Compromisos
 [Compromisos.docx](https://github.com/jjpenad/MISW4203-AppMoviles/files/12909757/Compromisos.docx)
 
+## Diseño UX/UI
+https://www.figma.com/file/BB2mPdHtedloEuNrPdCqPI/App?type=design&node-id=0%3A1&mode=design&t=L9usIHMY8F2zh2nI-1
+
 ## Historias de usuario
 
 | Identificador          | Nombre       | Descripción     | PHU | Tareas | Sprint |
