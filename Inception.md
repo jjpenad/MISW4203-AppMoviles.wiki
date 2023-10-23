@@ -3,6 +3,7 @@
 
 ## Diseño UX/UI
 https://www.figma.com/file/BB2mPdHtedloEuNrPdCqPI/App?type=design&node-id=0%3A1&mode=design&t=L9usIHMY8F2zh2nI-1
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FBB2mPdHtedloEuNrPdCqPI%2FApp%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3DL9usIHMY8F2zh2nI-1" allowfullscreen></iframe>
 
 ## Historias de usuario
 
