@@ -16,10 +16,10 @@
 * Lugar: Zoom (online)
 
 ### 2. Asistentes
-Juan José Peña
-Sebastián Moreno
-Nicolás Rey
-Esneider Restrepo
+* Juan José Peña
+* Sebastián Moreno
+* Nicolás Rey
+* Esneider Restrepo
 
 ### 3. Agenda
 Actualización sobre el estado de las tareas de cada integrante.
