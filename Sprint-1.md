@@ -1,2 +1,3 @@
 ## Retrospectiva Sprint 1
-![Stop, Start, Continue](https://github.com/jjpenad/MISW4203-AppMoviles/assets/37279431/220e13a2-cdbc-442b-af2d-64b61df9c471)
+![Retrospectiva Iteración 1](https://github.com/jjpenad/MISW4203-AppMoviles/assets/97612376/61baca50-a47f-49d7-a913-563bcbfb08e3)
+
