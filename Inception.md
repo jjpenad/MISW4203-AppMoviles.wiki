@@ -1,3 +1,6 @@
+## Retrospectiva Inception
+![Retrospectiva Inspection](https://github.com/jjpenad/MISW4203-AppMoviles/assets/97612376/cc6e3bc8-d00d-4260-9574-1b68a21e7ecd)
+
 ## Compromisos
 [Compromisos.docx](https://github.com/jjpenad/MISW4203-AppMoviles/files/12909757/Compromisos.docx)
 
