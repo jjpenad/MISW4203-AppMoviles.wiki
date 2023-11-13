@@ -40,6 +40,8 @@ Lugar: Zoom (online)
 
 # Semana 5
 
+[Martes 7 de Noviembre](https://uniandes-my.sharepoint.com/:v:/g/personal/jj_penad_uniandes_edu_co/EUN7EWzzUyhHoWLF0SP1JagB0hSrQpDiRmSz603BCVsQ0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=wQ80R0)
+
 # Semana 6
 
 # Semana 7
