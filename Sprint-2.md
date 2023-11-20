@@ -12,3 +12,10 @@
 2. Todos nuestros servicios hacen uso del Dispatcher IO para las operaciones de red y llamados al Backend REST 
 ![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/dc1aa4ae-3426-4119-b339-f5389a243957)
 
+3. En todos nuestros elementos visuales hacemos uso de la funcionalidad de DataBinding. De acuerdo a la documentación oficial, esto representa una mejora en comparación de el uso de R.id para el acceso a los objetos visuales.
+
+![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/f6e0a248-2d63-42e9-bd8d-9ec19b1a93ae)
+
+![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/e8bc370c-c1dc-4a10-b3ef-058a76bb98ae)
+
+![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/3e98e4df-8413-4317-bc89-534249d1ac60)
