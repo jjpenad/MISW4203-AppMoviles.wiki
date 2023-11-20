@@ -22,4 +22,5 @@
 
 ----------
 #### APK
-[APK-Sprint1](https://uniandes-my.sharepoint.com/:u:/g/personal/sg_moreno1543_uniandes_edu_co/EbZebRxTtBBAqNtCiiCdy-4BWnTDAaUsuXxcABXIlfo3qg?e=Nn1KvX)
+[APK-Sprint1](https://github.com/jjpenad/MISW4203-AppMoviles/blob/main/apk/app-debug-s1.apk)
+[APK-Sprint2](https://github.com/jjpenad/MISW4203-AppMoviles/blob/main/apk/app-debug-s2.apk)
