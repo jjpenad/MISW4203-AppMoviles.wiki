@@ -23,6 +23,6 @@
 ----------
 #### APK
 
-[APK-Sprint1](https://github.com/jjpenad/MISW4203-AppMoviles/blob/main/apk/app-debug-s1.apk)
+* [APK-Sprint1](https://github.com/jjpenad/MISW4203-AppMoviles/blob/main/apk/app-debug-s1.apk)
 
-[APK-Sprint2](https://github.com/jjpenad/MISW4203-AppMoviles/blob/main/apk/app-debug-s2.apk)
+* [APK-Sprint2](https://github.com/jjpenad/MISW4203-AppMoviles/blob/main/apk/app-debug-s2.apk)
