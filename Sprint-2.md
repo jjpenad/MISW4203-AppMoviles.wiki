@@ -19,3 +19,9 @@
 ![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/e8bc370c-c1dc-4a10-b3ef-058a76bb98ae)
 
 ![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/3e98e4df-8413-4317-bc89-534249d1ac60)
+
+## Perfilamiento
+1. Google Pixel XL API 29
+![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/60227671/7d7914fc-7019-4dca-a192-6e8098a71d79)
+
+Las principales vistas con mayor consumo de energia son aquellas que listan información, que en nuestro caso son ArtistList, AlbumList y CollectorList. El uso de memoria se mantiene cerca de 70MB en promedio y el uso de la CPU en promedio fue de 38%.
