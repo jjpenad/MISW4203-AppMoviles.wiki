@@ -44,6 +44,37 @@ Lugar: Zoom (online)
 
 # Semana 6
 
+## Acta de Reunión
+### 1. Detalles de la Reunión:
+* Fecha: Miercoles 15 de octubre
+* Hora de inicio: 7:00 p.m.
+* Hora de finalización: 7:20 p.m.
+* Lugar: Zoom (online)
+
+### 2. Asistentes
+* Juan José Peña
+* Sebastián Moreno
+* Nicolás Rey
+* Esneider Restrepo
+
+### 3. Agenda
+Actualización sobre el estado de las tareas de cada integrante.
+Definición de entrega de las tareas a realizar.
+### 4. Discusión
+4.1 Actualización sobre el estado de las tareas de cada integrante
+* **Juan José Peña:** Realizó las pruebas de Espreso de las HUs de sprint 1.
+* **Sebastián Moreno:** Ya realizó sus pendientes de las historias del sprint pasado
+* **Nicolás Rey:**: Inició el desarrollo de sus historias de usuario
+* **Esneider Restrepo:**: Inició el desarrollo de sus historias de usuario.
+
+### 5. Próximos Pasos
+Terminar las tareas asignadas a cada integrante cuanto antes apra integrar con las pruebas y hacer una reunión hacia el final de la semana para la preparación y entrega final.
+
+### 6. Próxima Reunión
+Fecha: Martes 21 de noviembre de 2023
+Hora: 7:00 p.m.
+Lugar: Zoom (online)
+
 # Semana 7
 
 # Semana 8
