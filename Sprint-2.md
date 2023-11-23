@@ -1,5 +1,6 @@
 ## Retrospectiva Sprint 2
-![Sprint 2](https://github.com/jjpenad/MISW4203-AppMoviles/assets/97612376/dd793e32-7857-48c4-9f63-7e011121d398)
+![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/97612376/084de152-9106-4939-af07-52b51d2d5098)
+
 
 
 ## Gráfica de velocidad iteración 1 
