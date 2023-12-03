@@ -1,9 +1,11 @@
 Sprint 3
 
-Burnchart Sprint 3
+Burnchart Sprint 2
 
-![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/97612376/9fa71527-e592-4fc7-a4aa-1d132b613c86)
+![image](https://github.com/jjpenad/MISW4203-AppMoviles/assets/97612376/39df08f3-c041-4b4d-a7eb-d618f78c7831)
 
+
+Se puede observar el desempeño adecuado de la gráfica del sprint pasado, aunque hubo algunos problemas asociados con cumplimientos por semana se logró el resultado final de forma exitosa para lograr cumplir con el MVP.
 
 ## Perfilamiento
 1. Google Pixel XL API 29
