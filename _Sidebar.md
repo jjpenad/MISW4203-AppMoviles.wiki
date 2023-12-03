@@ -13,6 +13,7 @@
 
 [Arquitectura](Arquitectura)
 
+Tanto para la iteración 2 como la 3 se pudo observar un cumplimiento del plan de development.
 
 
 
