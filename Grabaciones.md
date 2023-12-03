@@ -77,31 +77,34 @@ Lugar: Zoom (online)
 
 # Semana 7
 
-1. Detalles de la Reunión:
+## Acta de Reunión
+### 1. Detalles de la Reunión:
+
 Fecha: Miercoles 28 de noviembre
 Hora de inicio: 8:00 a.m.
 Hora de finalización: 10:00 a.m.
 Lugar: Zoom (online)
-2. Asistentes
+
+###2. Asistentes
 Juan José Peña
 Sebastián Moreno
 Nicolás Rey
 Esneider Restrepo
 
-3. Agenda
+###3. Agenda
 Actualización sobre el estado de las tareas de cada integrante. Definición de entrega de las tareas a realizar.
 
-4. Discusión
+###4. Discusión
 4.1 Actualización sobre el estado de las tareas de cada integrante
 
 Juan José Peña: Realizó el scroll para las hu seleccionadas.
 Sebastián Moreno: Ya realizó la mayor parte de la Hu de create album.
 Nicolás Rey:: Avanzó en el desarrollo de las pruebas de las HU.
 Esneider Restrepo:: Desarolló parte de la HU asociada.
-5. Próximos Pasos
+###5. Próximos Pasos
 Terminar las Hu pendientes y lo que falta de las adelantadas.
 
-6. Próxima Reunión
+###6. Próxima Reunión
 Fecha: 30 de noviembre de 2023
 Hora: 8:00 a.m.
 Lugar: Zoom (online)
